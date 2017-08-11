@@ -27,6 +27,7 @@ Here are walk-throughs of how to use certain features in the library.
 This is information about developing the library itself.
 
 * [Design Principles](https://github.com/rapid7/nexpose-client-python/wiki/Design-Principles)
+* [Development Environment Setup](https://github.com/rapid7/nexpose-client-python/wiki/Development-Environment-Setup)
 
 ### Conversion Guides
 
