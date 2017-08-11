@@ -63,7 +63,7 @@ To use a virtualenv, activate it with `pyenv activate nexpose-py27`.
 
 ## Installing Python and dependencies for macOS
 
-macOS should have a fairly recent version of Python installed, such as 2.7.10. This should be sufficient for the most part. Using [Virtualenv](https://virtualenv.pypa.io/en/stable/) to isolate project dependencies will helpful, and can be installed with either `pip` or [Homebrew](https://brew.sh/)
+macOS should have a fairly recent version of Python installed, such as 2.7.10. This should be sufficient for the most part. Using [Virtualenv](https://virtualenv.pypa.io/en/stable/) to isolate project dependencies will be helpful, and can be installed with either `pip` or [Homebrew](https://brew.sh/)
 
 ### Advanced Installation: Multiple Python Versions
 
@@ -110,6 +110,7 @@ To use a virtualenv, activate it with `pyenv activate nexpose-py27`.
     git clone https://github.com/<youruser>/nexpose-client-python.git <path/to/workspace>`
     ```
 - Create a Python Virtualenv and then activate it
+
     With pyenv:
     ```
     pyenv virtualenv 2.7.13 nexpose-py27
