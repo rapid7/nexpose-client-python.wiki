@@ -103,9 +103,12 @@ To use a virtualenv, activate it with `pyenv activate nexpose-py27`.
 
 # Prepare Environment
 
-- [Fork](https://github.com/rapid7/nexpose-client-python/wiki/_new#fork-destination-box) the repository.
+- [Fork](https://github.com/rapid7/nexpose-client-python#fork-destination-box) the repository.
 - Create a directory somewhere to use as a workspace
-- Clone your fork: `git clone https://github.com/<youruser>/nexpose-client-python.git <path/to/workspace>`
+- Clone your fork: 
+    ```
+    git clone https://github.com/<youruser>/nexpose-client-python.git <path/to/workspace>`
+    ```
 - Create a Python Virtualenv and then activate it
     With pyenv:
     ```
