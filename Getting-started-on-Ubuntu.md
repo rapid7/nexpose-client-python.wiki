@@ -7,8 +7,8 @@
     mkdir nexpose
     cd nexpose
 
-# Create virtual environment for Python 2.7 (optional).
-    virtualenv -p /usr/bin/python2.7 .venv
+# Create virtual environment for Python (optional), specifying the version (2.7, 3.4, etc.)
+    virtualenv -p /usr/bin/pythonX.Y .venv
     source .venv/bin/activate
 
 # Option 1: Install from PyPi.
